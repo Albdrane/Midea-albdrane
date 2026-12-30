@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Al-Badrani</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top right, #113063, #071326 55%, #040b17 100%);
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2563eb, #06b6d4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      box-shadow: 0 0 30px rgba(37, 99, 235, 0.45);
+      border: 3px solid rgba(255, 255, 255, 0.15);
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      letter-spacing: 0.5px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #93c5fd;
+      margin-bottom: 32px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      padding: 12px 16px;
+      background: rgba(15, 34, 66, 0.72);
+      border: 1px solid rgba(96, 165, 250, 0.22);
+      border-radius: 16px;
+      text-decoration: none;
+      color: #ffffff;
+      backdrop-filter: blur(10px);
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .link-card:hover {
+      transform: translateY(-3px);
+      background: rgba(23, 51, 97, 0.9);
+      border-color: rgba(56, 189, 248, 0.65);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    }
+
+    .icon-badge {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 14px;
+      flex-shrink: 0;
+    }
+
+    .icon-badge svg {
+      width: 24px;
+      height: 24px;
+      fill: #ffffff;
+    }
+
+    .instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+    .tiktok { background: #000000; border: 1px solid rgba(255, 255, 255, 0.2); }
+    .telegram { background: #26A5E4; }
+    .snapchat { background: #FFFC00; }
+    .snapchat svg { fill: #000000; }
+    .facebook { background: #1877F2; }
+    .whatsapp { background: #25D366; }
+
+    .link-info {
+      text-align: left;
+      flex-grow: 1;
+    }
+
+    .link-title {
+      font-size: 15px;
+      font-weight: 600;
+      display: block;
+    }
+
+    .link-handle {
+      font-size: 12px;
+      color: #93c5fd;
+    }
+
+    .arrow {
+      font-size: 18px;
+      color: #60a5fa;
+      margin-left: 8px;
+      transition: transform 0.2s ease;
+    }
+
+    .link-card:hover .arrow {
+      transform: translateX(4px);
+    }
+
+    footer {
+      margin-top: 36px;
+      font-size: 12px;
+      color: rgba(147, 197, 253, 0.6);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="avatar">MB</div>
+    <h1>Media Al-Badrani</h1>
+    <p class="subtitle">Connect with us on social media</p>
+
+    <div class="links">
+      <!-- Instagram -->
+      <a class="link-card" href="https://www.instagram.com/m_i8.r" target="_blank" rel="noopener noreferrer">
+        <div class="icon-badge instagram">
+          <svg viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.25-3a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Instagram</span>
+          <span class="link-handle">@m_i8.r</span>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <!-- TikTok -->
+      <a class="link-card" href="https://www.tiktok.com/@m_i8.r" target="_blank" rel="noopener noreferrer">
+        <div class="icon-badge tiktok">
+          <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">TikTok</span>
+          <span class="link-handle">@m_i8.r</span>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <!-- Telegram -->
+      <a class="link-card" href="https://t.me/m_i8rr" target="_blank" rel="noopener noreferrer">
+        <div class="icon-badge telegram">
+          <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Telegram</span>
+          <span class="link-handle">@m_i8rr</span>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <!-- Snapchat -->
+      <a class="link-card" href="https://www.snapchat.com/add/c_8gw" target="_blank" rel="noopener noreferrer">
+        <div class="icon-badge snapchat">
+          <svg viewBox="0 0 24 24"><path d="M12.166 3c.796 0 3.495.223 4.769 3.073.426.957.326 2.587.24 3.963l-.002.04c-.013.218-.026.425-.026.612.008.191.157.314.37.382.133.043.285.064.442.064.265 0 .53-.061.717-.129a.56.56 0 0 1 .191-.034c.219 0 .454.132.511.341.069.254-.094.513-.391.635-.191.078-.414.15-.633.22-.392.126-.796.256-.971.454-.176.198-.111.503.053.799.644 1.164 1.662 2.212 2.662 2.608.259.103.384.339.327.581-.093.394-.688.65-1.564.79-.121.02-.21.115-.235.235-.035.174-.074.365-.148.554-.069.174-.229.261-.416.261-.116 0-.247-.033-.384-.073-.31-.091-.662-.158-1.028-.158-.349 0-.707.061-1.055.276-.599.371-1.264.843-2.164.843-.035 0-.07-.002-.105-.005-.035.003-.07.005-.105.005-.9 0-1.565-.472-2.164-.843-.348-.215-.706-.276-1.055-.276-.366 0-.718.067-1.028.158-.137.04-.268.073-.384.073-.187 0-.347-.087-.416-.261-.074-.189-.113-.38-.148-.554-.025-.12-.114-.215-.235-.235-.876-.14-1.471-.396-1.564-.79-.057-.242.068-.478.327-.581 1-.396 2.018-1.444 2.662-2.608.164-.296.229-.601.053-.799-.175-.198-.579-.328-.971-.454-.219-.07-.442-.142-.633-.22-.297-.122-.46-.381-.391-.635.057-.209.292-.341.511-.341.066 0 .131.012.191.034.187.068.452.129.717.129.157 0 .309-.021.442-.064.213-.068.362-.191.37-.382 0-.187-.013-.394-.026-.612l-.002-.04c-.086-1.376-.186-3.006.24-3.963C8.671 3.223 11.37 3 12.166 3z"/></svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Snapchat</span>
+          <span class="link-handle">c_8gw</span>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <!-- Facebook -->
+      <a class="link-card" href="https://www.facebook.com/share/1JCwrwuLRE/" target="_blank" rel="noopener noreferrer">
+        <div class="icon-badge facebook">
+          <svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.56c0-.93.26-1.56 1.59-1.56h1.7V4.14c-.29-.04-1.3-.14-2.47-.14-2.44 0-4.12 1.49-4.12 4.23v2.37H7.44v3.2h2.76V22h3.3z"/></svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">Facebook</span>
+          <span class="link-handle">Media Al-Badrani</span>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <!-- WhatsApp -->
+      <a class="link-card" href="https://wa.me/218911408020" target="_blank" rel="noopener noreferrer">
+        <div class="icon-badge whatsapp">
+          <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.96 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.34.07.12.07.72-.17 1.4z"/></svg>
+        </div>
+        <div class="link-info">
+          <span class="link-title">WhatsApp</span>
+          <span class="link-handle">+218 91 140 8020</span>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <footer>© 2026 Media Al-Badrani</footer>
+  </div>
+</body>
+</html>
